@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Conversao_moedas", "Conversao_moedas.csproj", "{A88B10C8-3869-9CD5-D1EE-9B134FD3C9B1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A88B10C8-3869-9CD5-D1EE-9B134FD3C9B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A88B10C8-3869-9CD5-D1EE-9B134FD3C9B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A88B10C8-3869-9CD5-D1EE-9B134FD3C9B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A88B10C8-3869-9CD5-D1EE-9B134FD3C9B1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {815B2F6E-1EAE-4914-BA3E-79FBABE8BC37}
+	EndGlobalSection
+EndGlobal
