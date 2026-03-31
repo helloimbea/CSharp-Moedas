@@ -4,9 +4,7 @@ using static System.Console;
 
 class Program
 {
-    /// <summary>
-    /// Enum que representa as moedas disponíveis
-    /// </summary>
+
     enum Moeda
     {
         USD = 1,
@@ -22,11 +20,10 @@ class Program
             Clear();
             WriteLine("=== Conversor de Moedas ===");
 
-            // leitura do valor
+
             Write("Digite o valor em R$: ");
             decimal valor = decimal.Parse(ReadLine());
 
-            // menu
             WriteLine("\nEscolha a moeda:");
             WriteLine("1 - Dólar ($)");
             WriteLine("2 - Euro (€)");
@@ -39,10 +36,10 @@ class Program
 
             decimal convertido = Converter(valor, moedaEscolhida);
 
-            // arredondamento
+
             convertido = Math.Round(convertido, 2);
 
-            // formatação
+
             CultureInfo cultura = ObterCultura(moedaEscolhida);
 
             WriteLine($"\nValor convertido: {convertido.ToString("C", cultura)}");
@@ -52,9 +49,6 @@ class Program
         }
     }
 
-    /// <summary>
-    /// Realiza a conversão de moeda
-    /// </summary>
     static decimal Converter(decimal valor, Moeda destino)
     {
         switch (destino)
@@ -76,9 +70,7 @@ class Program
         }
     }
 
-    /// <summary>
-    /// Retorna a cultura correta para formatação
-    /// </summary>
+
     static CultureInfo ObterCultura(Moeda moeda)
     {
         switch (moeda)
